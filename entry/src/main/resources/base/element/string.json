@@ -1,0 +1,108 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "main moudle"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "A good SD-WAN app"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "EasyTier"
+    },
+    {
+      "name": "data_reason",
+      "value": "Share configs with other devices and get the device name"
+    },
+    {
+      "name": "i18_total",
+      "value": "Tot."
+    },
+    {
+      "name": "i18_ge",
+      "value": ""
+    },
+    {
+      "name": "i18_tiao",
+      "value": ""
+    },
+    {
+      "name": "i18_enable",
+      "value": "Enable"
+    },
+    {
+      "name": "i18_favorite",
+      "value": "Favorite"
+    },
+    {
+      "name": "i18_share",
+      "value": "Share"
+    },
+    {
+      "name": "i18_delete",
+      "value": "Delete"
+    },
+    {
+      "name": "i18_rename",
+      "value": "Rename"
+    },
+    {
+      "name": "socks5_port",
+      "value": "socks5 Server Port"
+    },
+    {
+      "name": "vpn_portal",
+      "value": "VPN Portal"
+    },
+    {
+      "name": "virtual_ip",
+      "value": "IP"
+    },
+    {
+      "name": "basic_setting",
+      "value": "Basic Setting"
+    },
+    {
+      "name": "algorithm_setting",
+      "value": "Algorithm Setting"
+    },
+    {
+      "name": "data_compress_algo",
+      "value": "Data Compress Algorithm"
+    },
+    {
+      "name": "encryption_algorithm",
+      "value": "Encryption Algorithm"
+    },
+    {
+      "name": "secure_mode",
+      "value": "Secure Mode"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "form_description"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "form_label"
+    },
+    {
+      "name": "favorite_widget_desc",
+      "value": "FavoriteWidget"
+    },
+    {
+      "name": "favorite_widget_display_name",
+      "value": "FavoriteWidget"
+    },
+    {
+      "name": "disable_relay_data",
+      "value": "Disable Relay Data"
+    },
+    {
+      "name": "ipv6_public_addr_provider",
+      "value": "IPv6 Public Addr Provider"
+    }
+  ]
+}
